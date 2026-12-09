@@ -1,2 +1,35 @@
-bin/
-obj/
+[Bb]in/
+[Oo]bj/
+publish/
+artifacts/
+
+# User / IDE
+*.user
+*.suo
+*.userosscache
+.vs/
+.idea/
+.vscode/
+
+# Tests & coverage
+TestResults/
+*.trx
+coverage*.xml
+*.coverage
+
+# Local config & secrets
+appsettings.*.local.json
+secrets.json
+*.pfx
+
+# Local databases & logs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.log
+
+# Misc
+*.nupkg
+*.snupkg
+.DS_Store

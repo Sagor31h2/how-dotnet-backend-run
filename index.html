@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title></title>
+</head>
+<body>
+<aside id="sidebar" aria-label="Chapter and sections"></aside>
+<div id="viewport">
+  <div id="stage">
+    <header class="top">
+      <div><button type="button" class="sbtn" data-act="sidebar" aria-label="Toggle sidebar (S)" title="Toggle sidebar (S)">&#9776;</button><span class="crumb"></span><span class="sep">·</span><span id="section" class="section"></span></div>
+      <div class="live"><i></i>Live deck</div>
+    </header>
+    <main id="host"></main>
+    <footer class="foot">
+      <nav id="dots" class="dots" aria-label="Slides"></nav>
+      <div class="count"><span id="counter"></span><span id="stepi" class="stepi"></span></div>
+      <div class="btns">
+        <button type="button" class="nbtn" data-act="prev">&larr; Previous</button>
+        <button type="button" class="nbtn" data-act="next">Next &rarr;</button>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<aside id="notes" hidden aria-label="Speaker notes"></aside>
+<div id="overview" hidden aria-label="Chapter overview"></div>
+<div id="compact">
+  <button type="button" data-act="prev" aria-label="Previous">&larr;</button>
+  <button type="button" data-act="overview" aria-label="Overview">&#9776;</button>
+  <button type="button" data-act="next" aria-label="Next">&rarr;</button>
+</div>
+<noscript>This deck needs JavaScript.</noscript>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

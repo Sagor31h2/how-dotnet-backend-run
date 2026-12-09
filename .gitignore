@@ -1,0 +1,36 @@
+node_modules
+dist
+.test-out
+*.log
+*.local
+.DS_Store
+
+# Vite / Node
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+.env
+.env.*
+!.env.example
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+*.dll
+*.pdb
+publish/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Docs
+docs/
